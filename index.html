@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Seguiment en temps real per a organitzadors de cavalcades. Comparteix un mapa perquè les famílies vegin per on passen els Reis.">
+    <meta name="description" content="Seguiment en temps real per a organitzadors de cavalcades. Comparteix el recorregut previst i la posició dels Reis en un mapa en temps real.">
     <meta name="keywords" content="Reis Mags, Cavalcada, tracking, GPS, temps real, seguiment">
     <meta name="author" content="Els Tres Reis">
     
@@ -52,13 +52,17 @@
 
         <section class="demo wrap" id="beneficis" aria-labelledby="mapa-titol">
             <div class="demo-copy">
-                <h2 id="mapa-titol">El mapa que obriran les famílies</h2>
-                <p>Quan els Reis són a prop, les famílies poden decidir quan sortir de casa. Només han d’obrir l’enllaç del mapa al navegador del mòbil.</p>
+                <h2 id="mapa-titol">Del recorregut previst al seguiment en directe</h2>
+                <p>Si l’organització configura una ruta, les famílies poden consultar el recorregut abans que comenci la cavalcada. Durant la cavalcada, al mateix mapa veuen on són els Reis i quin tram ja han fet.</p>
             </div>
             <figure class="map-frame">
                 <figcaption>Demostració · dades de mostra</figcaption>
-                <img src="assets/mapa-mostra.svg" width="640" height="360" alt="Mapa d’un poble fictici amb la posició dels Reis marcada a prop de la plaça de l’Estel.">
-                <p class="map-key"><span aria-hidden="true"></span> Posició dels Reis</p>
+                <img src="assets/mapa-mostra.svg" width="640" height="360" alt="Mapa fictici: el tram ja recorregut va de l’oest fins a la posició dels Reis; el recorregut previst continua cap a l’est.">
+                <ul class="map-key" aria-label="Llegenda del mapa">
+                    <li><span class="key-planned" aria-hidden="true"></span> Recorregut previst</li>
+                    <li><span class="key-covered" aria-hidden="true"></span> Tram fet</li>
+                    <li><span class="key-position" aria-hidden="true"></span> Posició dels Reis</li>
+                </ul>
             </figure>
         </section>
 
@@ -66,7 +70,7 @@
             <div class="wrap">
                 <h2 id="funcionament-titol">Com funciona?</h2>
                 <ol class="steps">
-                    <li><h3>Configurem el seguiment</h3><p>T’ajudem a deixar l’app preparada abans de la cavalcada.</p></li>
+                    <li><h3>Configurem el seguiment</h3><p>T’ajudem a preparar l’app i, si ja teniu el recorregut previst, a mostrar-lo al mapa.</p></li>
                     <li><h3>L’organització porta el mòbil</h3><p>El dia de la cavalcada, una persona de l’equip activa el seguiment i porta el mòbil durant el recorregut.</p></li>
                     <li><h3>Les famílies obren l’enllaç</h3><p>Comparteix el mapa per WhatsApp, xarxes socials o als cartells de la cavalcada.</p></li>
                 </ol>

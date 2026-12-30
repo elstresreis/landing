@@ -19,6 +19,9 @@
     <text x="377" y="274">Jardins de la Riera</text>
   </g>
   <text x="591" y="169" fill="#3c5962" font-family="system-ui, sans-serif" font-size="16" transform="rotate(84 591 169)">La Riera</text>
+  <path d="M90 236h124v-67h171v-66h112" fill="none" stroke="#fff3d8" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M90 236h124v-67h171v-66h112" fill="none" stroke="#604585" stroke-width="5" stroke-dasharray="8 7" stroke-linejoin="round"/>
+  <path d="M90 236h124v-67h71" fill="none" stroke="#006654" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="285" cy="169" r="37" fill="#8b2538" fill-opacity=".09" stroke="#8b2538" stroke-opacity=".35" stroke-width="2"/>
   <path d="M285 168c-3-7-19-19-19-32a19 19 0 1 1 38 0c0 13-16 25-19 32Z" fill="#8b2538" stroke="#fffdf7" stroke-width="2"/>
   <path d="m275 131 5 4 5-7 5 7 5-4-2 12h-16Z" fill="none" stroke="#f4d36e" stroke-width="1.7" stroke-linejoin="round"/>
