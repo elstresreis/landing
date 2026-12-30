@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <pattern id="aigua" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 9h12" stroke="#bad9e0" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#eeeae0"/>
+  <path d="M537-10q-33 71 7 125t20 109q-25 64 4 136h72V0Z" fill="#cadee3"/>
+  <path d="M537-10q-33 71 7 125t20 109q-25 64 4 136h72V0Z" fill="url(#aigua)"/>
+  <path d="M105 30h97v64h-97zM366 217h119v92H366zM72 243h85v78H72z" fill="#dbe4c8"/>
+  <g fill="#e1dbce" stroke="#d7cfbf" stroke-width="1">
+    <path d="M226 24h48v62h-48zM300 24h74v62h-74zM396 24h95l-7 62h-88zM18 45h62v43H18zM18 120h62v38H18zM100 121h102v34H100zM228 120h42v36h-42zM300 120h73v35h-73zM398 120h86v35h-86zM18 184h53v39H18zM94 181h106v41H94zM228 183h40v40h-40zM293 185h58v37h-58zM375 183h116v22H375zM17 250h35v68H17zM182 249h67v70h-67zM275 249h68v70h-68z"/>
+  </g>
+  <g fill="none" stroke="#fffdf7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-8 103h520M-8 169h531M-8 236h563M-8 335h557M90-5v242L61 360M214-5v241l-49 124M285-5v242l-30 123M385-5v175l-26 65v125M510-5l-13 107 1 66 16 68-15 124"/>
+  </g>
+  <g fill="#4a5441" font-family="system-ui, sans-serif" font-size="16" font-weight="600">
+    <text x="114" y="64">Plaça de l’Estel</text>
+    <text x="377" y="274">Jardins de la Riera</text>
+  </g>
+  <text x="591" y="169" fill="#3c5962" font-family="system-ui, sans-serif" font-size="16" transform="rotate(84 591 169)">La Riera</text>
+  <circle cx="285" cy="169" r="37" fill="#8b2538" fill-opacity=".09" stroke="#8b2538" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M285 168c-3-7-19-19-19-32a19 19 0 1 1 38 0c0 13-16 25-19 32Z" fill="#8b2538" stroke="#fffdf7" stroke-width="2"/>
+  <path d="m275 131 5 4 5-7 5 7 5-4-2 12h-16Z" fill="none" stroke="#f4d36e" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="285" cy="169" r="4" fill="#8b2538"/>
+</svg>
