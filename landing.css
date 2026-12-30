@@ -113,3 +113,15 @@ main, section[id] { scroll-margin-block-start: 1rem; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+.legal-page { min-height: 100vh; display: flex; flex-direction: column; }
+.legal-hero { padding-block: clamp(1.9rem, 5vw, 3.6rem); }
+.legal-hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+.legal-main { flex: 1; max-width: 70ch; padding-block: clamp(2rem, 6vw, 4.5rem); overflow-wrap: anywhere; }
+.legal-main h2 { font-size: clamp(1.22rem, 2.8vw, 1.65rem); letter-spacing: -.02em; }
+.legal-main h2:not(:first-child) { margin-top: 1.65rem; }
+.legal-main p { margin-top: .65rem; color: var(--muted); line-height: 1.75; text-wrap: initial; }
+.legal-main strong { color: var(--ink); }
+.legal-main p a { color: var(--night); }
+.legal-back { margin-top: 2rem; }
+.legal-footer { text-align: center; }
